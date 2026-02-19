@@ -1,0 +1,73 @@
+[package]
+name = "nanochat-rs"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+candle-core = "0.8"
+candle-nn = "0.8"
+candle-transformers = "0.8"
+tokenizers = "0.21"
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+log = "0.4"
+env_logger = "0.11"
+chrono = "0.4"
+rand = "0.8"
+reqwest = { version = "0.12", features = ["blocking", "json"] }
+arrow = "54"
+parquet = "54"
+indicatif = "0.17"
+tiktoken-rs = "0.6"
+regex = "1"
+tempfile = "3"
+fs2 = "0.4"
+actix-web = "4"
+actix-cors = "0.7"
+tokio = { version = "1", features = ["full"] }
+futures = "0.3"
+sysinfo = "0.33"
+hostname = "0.4"
+num-traits = "0.2"
+glob = "0.3"
+rustc-hash = "1"
+rand_chacha = "0.3"
+lazy_static = "1"
+
+[[bin]]
+name = "base_train"
+path = "src/bin/base_train.rs"
+
+[[bin]]
+name = "base_eval"
+path = "src/bin/base_eval.rs"
+
+[[bin]]
+name = "chat_sft"
+path = "src/bin/chat_sft.rs"
+
+[[bin]]
+name = "chat_rl"
+path = "src/bin/chat_rl.rs"
+
+[[bin]]
+name = "chat_cli"
+path = "src/bin/chat_cli.rs"
+
+[[bin]]
+name = "chat_web"
+path = "src/bin/chat_web.rs"
+
+[[bin]]
+name = "chat_eval"
+path = "src/bin/chat_eval.rs"
+
+[[bin]]
+name = "tok_train"
+path = "src/bin/tok_train.rs"
+
+[[bin]]
+name = "tok_eval"
+path = "src/bin/tok_eval.rs"
